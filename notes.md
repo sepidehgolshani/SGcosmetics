@@ -64,4 +64,22 @@ https://github.com/username/YourProjectName
 
 
 
+# Update an Existing GitHub Project
 
+## Step 1: Add Changes
+
+```bash
+git add .
+```
+
+## Step 2: Commit Changes
+
+```bash
+git commit -m "Update project"
+```
+
+## Step 3: Push Changes to GitHub
+
+```bash
+git push
+```
