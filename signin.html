@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In .SG</title>
+    <link rel="title icon" type="image/png" href="./images/logo-b.png">
+
+    <link rel="stylesheet" href="./css/bootstrap.css">
+    <link rel="stylesheet" href="./css/navbar.css">
+    <link rel="stylesheet" href="./css/sign.css">
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.css"/>
+    <script src="https://kit.fontawesome.com/af9c4b841c.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+  <!-- Header -->
+  <header>
+    <!-- Navigation Section -->
+    <div id="navbar"></div>
+    <script>
+      fetch('navbar.html')
+        .then(response => response.text())
+        .then(data => {
+          document.getElementById('navbar').innerHTML = data;
+          // Now load the navbar.js script
+          const script = document.createElement('script');
+          script.src = './scripts/navbar.js';
+          document.body.appendChild(script); // Add the script to the document
+        });
+    </script>
+    <!-- End of Navigation Section  -->
+  </header>
+  <!-- End of Header -->
+
+  <main>
+    <div class="container signin-container">
+      <div class="row align-items-center">
+        <div class="col-lg-6 text-center">
+          <img src="./images/Signlogo.jpg" class="img-fluid "  alt="SG Brand Logo">
+        </div>
+
+        <div class="col-lg-6">
+          <div class="signin-box">
+          <h1 class="mt-4 mb-5 text-center">Sign in with Username</h1>
+            <form id="signinForm" class="needs-validation" novalidate>    
+              <div class="d-flex flex-column">
+                <div class="col mb-4">
+                  <label for="username" class="form-label visually-hidden">Username</label>
+                  <input class="form-control" id="username" type="text" name="username" placeholder="Username" required autocomplete="off">
+                  <div id="" class="invalid-feedback text-danger" >
+                    Please enter your username.
+                  </div>
+                </div>
+                <!-- You can use the same id in different HTML files, but 
+                     within each individual HTML file, the id must be unique.-->
+                <div class="col mt-2">
+                    <label for="password" class="form-label visually-hidden">Password</label>
+                    <input class="form-control" id="password" type="password" name="password" placeholder="Password" required autocomplete="off">
+                    <div id="error-empty" class="invalid-feedback text-danger" style="display: none;">
+                      Please enter your password.
+                    </div>
+                    <div id="error-incorrect" class="invalid-feedback text-danger" style="display: none;">
+                      Sorry, your password was incorrect. Please double-check your password.
+                    </div>  
+                </div>
+              </div>    
+
+              <div class="mb-5 mt-3">
+                <a style="font-size: 1.5em;" class="text-decoration-none text-light" href="#">Forgot Password?</a>
+              </div>
+
+              <div class="my-5">
+                <button class="btn btn-outline-light w-100 my-sign-btn" type="submit">SIGN IN</button>
+              </div>
+              
+              <div class="my-5">
+                <span style="font-size: 1.5em;">Don't have an account? </span>
+                <a href="./signup.html" style="font-size: 1.5em; color: #3eb3f7;" class="text-decoration-none">Sign up</a>
+              </div>
+
+            </form>
+          </div>
+        </div>
+      </div>
+      
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <div id="footer"></div>
+  <script>
+      fetch('footer.html')
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById('footer').innerHTML = data;
+      });
+  </script>
+  <!-- End of Footer  -->
+   
+  
+  <script src="./scripts/bootstrap.bundle.js"></script>
+  <script src="./scripts/signin.js"></script>
+</body>
+</html>

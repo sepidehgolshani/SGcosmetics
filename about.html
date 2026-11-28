@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About SG Cosmetics</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <script
+      src="https://kit.fontawesome.com/af9c4b841c.js"
+      crossorigin="anonymous"
+    ></script>
+
+    <link rel="stylesheet" href="./css/bootstrap.css" />
+    <link rel="stylesheet" href="./css/navbar.css" />
+    <link rel="stylesheet" href="./css/about.css" />
+  </head>
+
+  <body>
+    <!-- Header -->
+    <header>
+      <!-- Navigation Section -->
+      <div id="navbar"></div>
+      <script>
+        fetch("navbar.html")
+          .then((response) => response.text())
+          .then((data) => {
+            document.getElementById("navbar").innerHTML = data;
+            // Now load the navbar.js script
+            const script = document.createElement("script");
+            script.src = "./scripts/navbar.js";
+            document.body.appendChild(script); // Add the script to the document
+          });
+      </script>
+      <!-- End of Navigation Section  -->
+    </header>
+    <!-- End of Header -->
+
+    <main>
+      <!-- title Section -->
+      <div class="title-section pt-5">
+        <div class="text-center">
+          <h1>Explore the Beauty of SG Cosmetics</h1>
+          <p>Elegance. Confidence. Expression.</p>
+          <a href="/home.html">
+            <button class="btn btn-custom">Explore More</button>
+          </a>
+        </div>
+      </div>
+
+      <!-- About SG Content -->
+      <div class="container py-5">
+        <h1 class="text-center">About SG Cosmetics</h1>
+        <p class="lead text-center">
+          SG Cosmetics is a contemporary beauty brand inspired by bold colors,
+          refined elegance, and creative expression. With a passion for quality
+          and innovation, we aim to redefine everyday beauty through
+          thoughtfully designed makeup products that celebrate individuality,
+          enhance natural features, and empower everyone to express themselves
+          with confidence.
+        </p>
+
+        <h2 class="mt-4">Our Signature Collection</h2>
+        <ul class="list-group">
+          <li class="list-group-item">
+            <strong>Luminous Silk Concealer:</strong> A smooth, long-wearing
+            formula that effortlessly covers imperfections while keeping your
+            skin hydrated.
+          </li>
+          <li class="list-group-item">
+            <strong>Golden Peach Blush:</strong> A flattering peach-pink shade
+            infused with delicate golden shimmer for a naturally radiant
+            complexion.
+          </li>
+          <li class="list-group-item">
+            <strong>Luminous Glow Foundation:</strong> Delivers buildable
+            coverage and a luminous finish that enhances your skin's natural
+            radiance.
+          </li>
+          <li class="list-group-item">
+            <strong>Velvet Luxe Lipstick:</strong> A richly pigmented,
+            long-lasting formula that delivers intense color in a single swipe.
+          </li>
+        </ul>
+
+        <h2 class="mt-4">Our Beauty Philosophy</h2>
+        <p>
+          At SG Cosmetics, we believe beauty is a powerful form of
+          self-expression. We embrace individuality, creativity, and diversity
+          by celebrating beauty in all its forms. Our vision is to combine
+          exceptional quality with responsible beauty practices and a thoughtful
+          approach to sustainability.
+        </p>
+
+        <h2 class="mt-4">The SG Cosmetics Difference</h2>
+        <p>
+          SG Cosmetics brings together modern innovation and artistic
+          inspiration to elevate your beauty experience. Whether you prefer a
+          subtle everyday glow or a bold, glamorous look, our collection is
+          designed to inspire creativity and help you express your unique style
+          with confidence.
+        </p>
+      </div>
+    </main>
+    <!-- Footer -->
+    <div id="footer"></div>
+    <script>
+      fetch("footer.html")
+        .then((response) => response.text())
+        .then((data) => {
+          document.getElementById("footer").innerHTML = data;
+        });
+    </script>
+    <!-- End of Footer  -->
+
+    <script src="./scripts/bootstrap.bundle.js"></script>
+
+    <script src="./scripts/navbar.js" defer></script>
+    <!-- Why defer? It ensures the script runs after the HTML is fully loaded. -->
+  </body>
+</html>

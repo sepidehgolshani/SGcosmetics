@@ -1,0 +1,158 @@
+/******************** Navbar1 ********************/
+.my-icon{
+    font-size: 1.4em !important;
+    color: #333 !important;
+    transition: 0.5s !important;
+ }
+
+.my-icon:hover{
+    color: palevioletred !important;
+}
+
+.my-search-button{
+    font-size: 1.2em !important;
+    border: none !important;
+    color: #333 !important;
+    padding-left: 0px !important;
+}
+
+.my-search-button:hover{
+    border: none !important;
+    color: palevioletred !important;
+    transition: 0.5s !important;
+}
+
+.my-search-input{
+    background-color: transparent !important;
+    border: none !important;
+    border-radius: 0px !important;
+    border-bottom: 2px solid #4d4d4d !important;
+    box-shadow: none !important;
+    transition: 1s !important;
+    margin-bottom: 3px !important;
+}
+
+.my-search-input:focus{
+    background: transparent !important;
+    border-bottom: 2px solid palevioletred !important;
+    box-shadow: none !important;
+}
+
+/* tooltip */
+.tooltip-inner {
+    background-color: #eee !important; 
+    color: #000 !important; /* Text color */
+    z-index: 2 !important;
+}
+
+
+/* Medium and Large screens */
+@media (min-width: 768px) {
+  .tooltip {
+    top: -12px !important; /* Adjust the top position */
+  }
+}
+/* Small screens */
+@media (max-width: 768px) {
+    .navbar1 .nav-link {
+        display: inline-block !important;
+    }
+    
+    .tooltip {
+        left: 5px !important;
+    }
+
+    .tooltip-inner{
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.7)) !important;
+    color: #eee !important; /* Text color */
+}
+}
+
+
+
+/******************** Navbar2 ********************/ 
+.nav-menu{
+    background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.5)) !important;
+    padding: 20px !important;
+    transition: all 0.7s !important;
+    z-index: 20;     
+}
+
+.custom-navbar{
+    padding: 5px 30px !important;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.7)) !important;
+}
+
+.menu-item{
+    font-size: 1.5em !important;
+    color: #eee !important;
+    transition: color 1s !important;
+}
+
+.menu-item:hover{
+    color: snow !important;
+    font-weight: 600 !important;
+    border-bottom: 1px solid #eee !important;
+}
+
+.menu-item.active {
+    color: #d5a5ce !important;
+    font-weight: 600 !important;
+    }
+
+@media (max-width: 768px) {
+    .navbar-collapse {
+        background-color: #eee !important;
+        border-radius: 2px !important;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1) !important;
+        max-height: 60vh !important;                  /* حداکثر ارتفاع منو) */
+        padding: 10px 0px !important;
+    }
+
+    .menu-item{
+    color: #111111 !important;
+    padding-left: 15px !important;
+    }
+
+    .menu-item:hover{
+        color: rgb(70, 67, 72) !important;
+        background-color: rgb(215, 214, 215) !important;
+    }
+}
+
+/* Button X */
+.line1, .line2, .line3{
+    width: 23px !important;
+    height: 3px !important;
+    margin: 5px !important;
+    transition: all 0.4s !important;
+}
+
+.change .line1{
+    transform: rotate(-45deg) translate(-5px,6px) !important;
+}
+
+.change .line2{
+    opacity: 0 !important;
+}
+
+.change .line3{
+    transform: rotate(45deg) translate(-5px,-6px) !important;
+}
+   
+/* حالت ثابت Navbar 2 */
+.navbar2.fixed-top {
+    position: fixed !important;   /* در هنگام اسکرول  fixed تغییر حالت */
+    top: 0 !important;             /* چسبیده به بالای صفحه */
+    width: 100%;
+    z-index: 1050;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+/*  sticky حالت Navbar 2 */
+.navbar2.sticky-navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1020;
+    transition: top 0.3s ease;
+}

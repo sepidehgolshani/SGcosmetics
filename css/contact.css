@@ -1,0 +1,77 @@
+body {
+    background-color: #212529 !important;
+    font-family: Arial, sans-serif !important;
+}
+
+.square {
+    width: 10px !important;
+    height: 10px !important;
+    background-color: rgb(0, 0, 0) !important; 
+    display: inline-block !important;
+    margin-right: 5px !important;
+}
+           
+.contact-item {
+    margin-bottom: 30px !important;
+}
+
+.contact-item a {
+    color: #007bff !important;
+    text-decoration: none !important;
+    transition: all 0.3s ease !important; /* Smooth transition for color change */
+}
+
+.contact-item a:hover {
+    color: palevioletred !important;
+    font-size: 1.11rem !important;
+}
+
+.contact-box{
+    margin: 10px auto !important; 
+    padding: 20px 20px !important;
+    box-shadow: 0px 2px 8px 0px rgba(29, 29, 29, 0.5) !important; 
+    border-radius: 10px !important; 
+    background-color: #eee !important; 
+}
+
+@media (max-width: 389px) {
+    .my-header{
+      font-size: 1.7rem !important;
+      font-weight: 550 !important;
+    }
+  
+    .contact-box{
+      padding: 20px 15px !important;
+    }
+}
+
+/* My Custom Alert */
+.alert {
+    position: fixed !important;
+    top: 50% !important;
+    left: 50% !important;
+    transform: translate(-50%, -50%) !important;
+    z-index: 1000 !important; /* Ensure it appears above other content */
+    padding: 20px 30px !important;
+    max-width: 400px !important;
+    width: 90% !important; /* Makes it responsive for small screens */
+    border-radius: 8px !important;
+    font-size: 16px !important;
+    font-weight: bold !important;
+    text-align: center !important;
+    transition: opacity 0.3s ease, visibility 0.3s ease !important;
+    box-shadow: 0 4px 10px rgba(67, 67, 67, 0.3) !important;
+    display: none !important;
+}
+
+.alert-success {
+    background-color: #fff9f9 !important;
+    color: #101010 !important;
+    border: 1px solid #c3e6cb !important;
+}
+
+.alert-error {
+    background-color: #f8d7da !important;
+    color: #721c24 !important;
+    border: 1px solid #f5c6cb !important;
+}

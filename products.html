@@ -1,0 +1,800 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SG Product</title>
+    <link rel="stylesheet" href="./css/bootstrap.css" />
+    <link rel="stylesheet" href="./css/navbar.css" />
+    <link rel="stylesheet" href="./css/product.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.css"
+    />
+    <script
+      src="https://kit.fontawesome.com/af9c4b841c.js"
+      crossorigin="anonymous"
+    ></script>
+    <style>
+      body {
+        background-color: #212529 !important;
+        color: #fff;
+        font-family: Arial, sans-serif;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <!-- Navigation Section -->
+      <div id="navbar"></div>
+      <script>
+        fetch("navbar.html")
+          .then((response) => response.text())
+          .then((data) => {
+            document.getElementById("navbar").innerHTML = data;
+            // Now load the navbar.js script
+            const script = document.createElement("script");
+            script.src = "./scripts/navbar.js";
+            document.body.appendChild(script); // Add the script to the document
+          });
+      </script>
+      <!-- End of Navigation Section  -->
+    </header>
+    <!-- End of Header -->
+
+    <main>
+      <section>
+        <!-- Products Section -->
+        <div class="container-fluid text-center my-5 products-section">
+          <div class="row mx-sm-3">
+            <!-- Product 01 -->
+            <div class="col-md-6 col-lg-3 my-3">
+              <div class="card my-card">
+                <button
+                  class="btn my-card-btn"
+                  data-bs-toggle="button"
+                  aria-pressed="false"
+                >
+                  <i class="fa-regular fa-heart my-icon"></i>
+                </button>
+                <img
+                  src="./images/c1.avif"
+                  class="card-img-top mt-3"
+                  alt="Luminous Glow Foundation"
+                />
+                <div class="card-body pb-0">
+                  <h5 class="card-title">Luminous Glow Foundation</h5>
+                  <p class="card-text">
+                    A lightweight foundation that enhances natural radiance and
+                    creates a smooth, flawless complexion with buildable
+                    coverage.
+                  </p>
+                  <h6 class="text-center">$52.00</h6>
+                  <div class="mb-3">
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                  </div>
+                </div>
+                <a href="#" class="btn btn-outline-dark btn-lg my-bag-btn"
+                  >ADD TO BAG</a
+                >
+              </div>
+            </div>
+
+            <!-- Product 02 -->
+            <div class="col-md-6 col-lg-3 my-3">
+              <div class="card my-card">
+                <button
+                  class="btn my-card-btn"
+                  data-bs-toggle="button"
+                  aria-pressed="false"
+                >
+                  <i class="fa-regular fa-heart my-icon"></i>
+                </button>
+                <img
+                  src="./images/c2.avif"
+                  class="card-img-top mt-3"
+                  alt="Talc-Free Silky Blush"
+                />
+                <div class="card-body pb-0">
+                  <h5 class="card-title">Talc-Free Silky Blush</h5>
+                  <p class="card-text">
+                    A silky blush that blends effortlessly into your skin,
+                    delivering beautiful color and a naturally radiant finish.
+                  </p>
+                  <h6 class="text-center">$34.00</h6>
+                  <div class="mb-3">
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                  </div>
+                </div>
+                <a href="#" class="btn btn-outline-dark btn-lg my-bag-btn"
+                  >ADD TO BAG</a
+                >
+              </div>
+            </div>
+
+            <!-- Product 03 -->
+            <div class="col-md-6 col-lg-3 my-3">
+              <div class="card my-card">
+                <button
+                  class="btn my-card-btn"
+                  data-bs-toggle="button"
+                  aria-pressed="false"
+                >
+                  <i class="fa-regular fa-heart my-icon"></i>
+                </button>
+                <img
+                  src="./images/c3.avif"
+                  class="card-img-top mt-3"
+                  alt="Luminous Silk Concealer"
+                />
+                <div class="card-body pb-0">
+                  <h5 class="card-title">Luminous Silk Concealer</h5>
+                  <p class="card-text">
+                    A creamy concealer that brightens, corrects, and smooths
+                    imperfections for a fresh and naturally flawless complexion.
+                  </p>
+                  <h6 class="text-center">$32.00</h6>
+                  <div class="mb-3">
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                  </div>
+                </div>
+                <a href="#" class="btn btn-outline-dark btn-lg my-bag-btn"
+                  >ADD TO BAG</a
+                >
+              </div>
+            </div>
+
+            <!-- Product 04 -->
+            <div class="col-md-6 col-lg-3 my-3">
+              <div class="card my-card">
+                <button
+                  class="btn my-card-btn"
+                  data-bs-toggle="button"
+                  aria-pressed="false"
+                >
+                  <i class="fa-regular fa-heart my-icon"></i>
+                </button>
+                <img
+                  src="./images/c4.avif"
+                  class="card-img-top mt-3"
+                  alt="Radiant Glow Liquid Blush"
+                />
+                <div class="card-body pb-0">
+                  <h5 class="card-title">Radiant Glow Liquid Blush</h5>
+                  <p class="card-text">
+                    A weightless liquid blush offering buildable color, lasting
+                    hydration, and a beautifully luminous finish for everyday
+                    wear.
+                  </p>
+                  <h6 class="text-center">$32.00</h6>
+                  <div class="mb-3">
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                  </div>
+                </div>
+                <a href="#" class="btn btn-outline-dark btn-lg my-bag-btn"
+                  >ADD TO BAG</a
+                >
+              </div>
+            </div>
+
+            <!-- Product 05 -->
+            <div class="col-md-6 col-lg-3 my-3">
+              <div class="card my-card">
+                <button
+                  class="btn my-card-btn"
+                  data-bs-toggle="button"
+                  aria-pressed="false"
+                >
+                  <i class="fa-regular fa-heart my-icon"></i>
+                </button>
+                <img
+                  src="./images/c4.avif"
+                  class="card-img-top mt-3"
+                  alt="Velvet Luxe Lipstick"
+                />
+                <div class="card-body pb-0">
+                  <h5 class="card-title">Velvet Luxe Lipstick</h5>
+                  <p class="card-text">
+                    A richly pigmented lipstick that delivers intense color,
+                    comfortable wear, and an elegant velvet finish in every
+                    swipe.
+                  </p>
+                  <h6 class="text-center">$29.00</h6>
+                  <div class="mb-3">
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                  </div>
+                </div>
+                <a href="#" class="btn btn-outline-dark btn-lg my-bag-btn"
+                  >ADD TO BAG</a
+                >
+              </div>
+            </div>
+
+            <!-- Product 06 -->
+            <div class="col-md-6 col-lg-3 my-3">
+              <div class="card my-card">
+                <button
+                  class="btn my-card-btn"
+                  data-bs-toggle="button"
+                  aria-pressed="false"
+                >
+                  <i class="fa-regular fa-heart my-icon"></i>
+                </button>
+                <img
+                  src="./images/sw4.jpeg"
+                  class="card-img-top mt-3"
+                  alt="Golden Hour Bronzer"
+                />
+                <div class="card-body pb-0">
+                  <h5 class="card-title">Golden Hour Bronzer</h5>
+                  <p class="card-text">
+                    A smooth, blendable bronzer that adds natural warmth and
+                    subtle definition for an effortlessly sun-kissed complexion.
+                  </p>
+                  <h6 class="text-center">$38.00</h6>
+                  <div class="mb-3">
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                  </div>
+                </div>
+                <a href="#" class="btn btn-outline-dark btn-lg my-bag-btn"
+                  >ADD TO BAG</a
+                >
+              </div>
+            </div>
+
+            <!-- Product 07 -->
+            <div class="col-md-6 col-lg-3 my-3">
+              <div class="card my-card">
+                <button
+                  class="btn my-card-btn"
+                  data-bs-toggle="button"
+                  aria-pressed="false"
+                >
+                  <i class="fa-regular fa-heart my-icon"></i>
+                </button>
+                <img
+                  src="./images/sw8.jpeg"
+                  class="card-img-top mt-3"
+                  alt="Silk Finish Setting Powder"
+                />
+                <div class="card-body pb-0">
+                  <h5 class="card-title">Silk Finish Setting Powder</h5>
+                  <p class="card-text">
+                    A finely milled powder that sets makeup, minimizes unwanted
+                    shine, and leaves your skin feeling beautifully smooth.
+                  </p>
+                  <h6 class="text-center">$36.00</h6>
+                  <div class="mb-3">
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                  </div>
+                </div>
+                <a href="#" class="btn btn-outline-dark btn-lg my-bag-btn"
+                  >ADD TO BAG</a
+                >
+              </div>
+            </div>
+
+            <!-- Product 08 -->
+            <div class="col-md-6 col-lg-3 my-3">
+              <div class="card my-card">
+                <button
+                  class="btn my-card-btn"
+                  data-bs-toggle="button"
+                  aria-pressed="false"
+                >
+                  <i class="fa-regular fa-heart my-icon"></i>
+                </button>
+                <img
+                  src="./images/sw6.jpeg"
+                  class="card-img-top mt-3"
+                  alt="Crystal Shine Lip Gloss"
+                />
+                <div class="card-body pb-0">
+                  <h5 class="card-title">Crystal Shine Lip Gloss</h5>
+                  <p class="card-text">
+                    A luminous lip gloss that adds brilliant shine, nourishing
+                    comfort, and a naturally fuller appearance without
+                    stickiness.
+                  </p>
+                  <h6 class="text-center">$24.00</h6>
+                  <div class="mb-3">
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                  </div>
+                </div>
+                <a href="#" class="btn btn-outline-dark btn-lg my-bag-btn"
+                  >ADD TO BAG</a
+                >
+              </div>
+            </div>
+
+            <!-- Product 09 -->
+            <div class="col-md-6 col-lg-3 my-3">
+              <div class="card my-card">
+                <button
+                  class="btn my-card-btn"
+                  data-bs-toggle="button"
+                  aria-pressed="false"
+                >
+                  <i class="fa-regular fa-heart my-icon"></i>
+                </button>
+                <img
+                  src="./images/sw1.jpeg"
+                  class="card-img-top mt-3"
+                  alt="Midnight Eye Palette"
+                />
+                <div class="card-body pb-0">
+                  <h5 class="card-title">Midnight Eye Palette</h5>
+                  <p class="card-text">
+                    A versatile eyeshadow palette featuring richly pigmented
+                    shades for creating sophisticated everyday looks and
+                    dramatic evening styles.
+                  </p>
+                  <h6 class="text-center">$48.00</h6>
+                  <div class="mb-3">
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                  </div>
+                </div>
+                <a href="#" class="btn btn-outline-dark btn-lg my-bag-btn"
+                  >ADD TO BAG</a
+                >
+              </div>
+            </div>
+
+            <!-- Product 10 -->
+            <div class="col-md-6 col-lg-3 my-3">
+              <div class="card my-card">
+                <button
+                  class="btn my-card-btn"
+                  data-bs-toggle="button"
+                  aria-pressed="false"
+                >
+                  <i class="fa-regular fa-heart my-icon"></i>
+                </button>
+                <img
+                  src="./images/c1.avif"
+                  class="card-img-top mt-3"
+                  alt="Volume Luxe Mascara"
+                />
+                <div class="card-body pb-0">
+                  <h5 class="card-title">Volume Luxe Mascara</h5>
+                  <p class="card-text">
+                    A volumizing mascara that lifts, lengthens, and defines each
+                    lash for a bold yet beautifully natural appearance.
+                  </p>
+                  <h6 class="text-center">$28.00</h6>
+                  <div class="mb-3">
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                  </div>
+                </div>
+                <a href="#" class="btn btn-outline-dark btn-lg my-bag-btn"
+                  >ADD TO BAG</a
+                >
+              </div>
+            </div>
+
+            <!-- Product 11 -->
+            <div class="col-md-6 col-lg-3 my-3">
+              <div class="card my-card">
+                <button
+                  class="btn my-card-btn"
+                  data-bs-toggle="button"
+                  aria-pressed="false"
+                >
+                  <i class="fa-regular fa-heart my-icon"></i>
+                </button>
+                <img
+                  src="./images/sw7.jpeg"
+                  class="card-img-top mt-3"
+                  alt="Pearl Glow Highlighter"
+                />
+                <div class="card-body pb-0">
+                  <h5 class="card-title">Pearl Glow Highlighter</h5>
+                  <p class="card-text">
+                    A luminous highlighter that captures light beautifully,
+                    enhancing your natural features with a soft and radiant
+                    glow.
+                  </p>
+                  <h6 class="text-center">$35.00</h6>
+                  <div class="mb-3">
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                  </div>
+                </div>
+                <a href="#" class="btn btn-outline-dark btn-lg my-bag-btn"
+                  >ADD TO BAG</a
+                >
+              </div>
+            </div>
+
+            <!-- Product 12 -->
+            <div class="col-md-6 col-lg-3 my-3">
+              <div class="card my-card">
+                <button
+                  class="btn my-card-btn"
+                  data-bs-toggle="button"
+                  aria-pressed="false"
+                >
+                  <i class="fa-regular fa-heart my-icon"></i>
+                </button>
+                <img
+                  src="./images/img-anim3.jpg"
+                  class="card-img-top mt-3"
+                  alt="Perfect Canvas Primer"
+                />
+                <div class="card-body pb-0">
+                  <h5 class="card-title">Perfect Canvas Primer</h5>
+                  <p class="card-text">
+                    A lightweight primer that smooths skin texture and creates
+                    an even canvas for effortless, long-lasting makeup
+                    application.
+                  </p>
+                  <h6 class="text-center">$39.00</h6>
+                  <div class="mb-3">
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                  </div>
+                </div>
+                <a href="#" class="btn btn-outline-dark btn-lg my-bag-btn"
+                  >ADD TO BAG</a
+                >
+              </div>
+            </div>
+
+            <!-- Product 13 -->
+            <div class="col-md-6 col-lg-3 my-3">
+              <div class="card my-card">
+                <button
+                  class="btn my-card-btn"
+                  data-bs-toggle="button"
+                  aria-pressed="false"
+                >
+                  <i class="fa-regular fa-heart my-icon"></i>
+                </button>
+                <img
+                  src="./images/img-anim2.jpg"
+                  class="card-img-top mt-3"
+                  alt="Hydra Glow Serum"
+                />
+                <div class="card-body pb-0">
+                  <h5 class="card-title">Hydra Glow Serum</h5>
+                  <p class="card-text">
+                    A refreshing facial serum designed to replenish moisture and
+                    reveal a smoother, softer, and naturally luminous
+                    complexion.
+                  </p>
+                  <h6 class="text-center">$46.00</h6>
+                  <div class="mb-3">
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                  </div>
+                </div>
+                <a href="#" class="btn btn-outline-dark btn-lg my-bag-btn"
+                  >ADD TO BAG</a
+                >
+              </div>
+            </div>
+
+            <!-- Product 14 -->
+            <div class="col-md-6 col-lg-3 my-3">
+              <div class="card my-card">
+                <button
+                  class="btn my-card-btn"
+                  data-bs-toggle="button"
+                  aria-pressed="false"
+                >
+                  <i class="fa-regular fa-heart my-icon"></i>
+                </button>
+                <img
+                  src="./images/c3.avif"
+                  class="card-img-top mt-3"
+                  alt="Precision Brow Pencil"
+                />
+                <div class="card-body pb-0">
+                  <h5 class="card-title">Precision Brow Pencil</h5>
+                  <p class="card-text">
+                    A precise brow pencil that effortlessly fills, shapes, and
+                    defines your eyebrows for a polished and natural look.
+                  </p>
+                  <h6 class="text-center">$22.00</h6>
+                  <div class="mb-3">
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                  </div>
+                </div>
+                <a href="#" class="btn btn-outline-dark btn-lg my-bag-btn"
+                  >ADD TO BAG</a
+                >
+              </div>
+            </div>
+
+            <!-- Product 15 -->
+            <div class="col-md-6 col-lg-3 my-3">
+              <div class="card my-card">
+                <button
+                  class="btn my-card-btn"
+                  data-bs-toggle="button"
+                  aria-pressed="false"
+                >
+                  <i class="fa-regular fa-heart my-icon"></i>
+                </button>
+                <img
+                  src="./images/c1.avif"
+                  class="card-img-top mt-3"
+                  alt="Intense Black Eyeliner"
+                />
+                <div class="card-body pb-0">
+                  <h5 class="card-title">Intense Black Eyeliner</h5>
+                  <p class="card-text">
+                    A smooth, richly pigmented eyeliner that creates precise
+                    lines and bold definition for effortlessly captivating eye
+                    makeup.
+                  </p>
+                  <h6 class="text-center">$26.00</h6>
+                  <div class="mb-3">
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                  </div>
+                </div>
+                <a href="#" class="btn btn-outline-dark btn-lg my-bag-btn"
+                  >ADD TO BAG</a
+                >
+              </div>
+            </div>
+
+            <!-- Product 16 -->
+            <div class="col-md-6 col-lg-3 my-3">
+              <div class="card my-card">
+                <button
+                  class="btn my-card-btn"
+                  data-bs-toggle="button"
+                  aria-pressed="false"
+                >
+                  <i class="fa-regular fa-heart my-icon"></i>
+                </button>
+                <img
+                  src="./images/sw5.jpeg"
+                  class="card-img-top mt-3"
+                  alt="Soft Touch Lip Balm"
+                />
+                <div class="card-body pb-0">
+                  <h5 class="card-title">Soft Touch Lip Balm</h5>
+                  <p class="card-text">
+                    A nourishing lip balm that delivers lasting moisture, a
+                    delicate touch of color, and beautifully soft lips.
+                  </p>
+                  <h6 class="text-center">$19.00</h6>
+                  <div class="mb-3">
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                  </div>
+                </div>
+                <a href="#" class="btn btn-outline-dark btn-lg my-bag-btn"
+                  >ADD TO BAG</a
+                >
+              </div>
+            </div>
+
+            <!-- Product 17 -->
+            <div class="col-md-6 col-lg-3 my-3">
+              <div class="card my-card">
+                <button
+                  class="btn my-card-btn"
+                  data-bs-toggle="button"
+                  aria-pressed="false"
+                >
+                  <i class="fa-regular fa-heart my-icon"></i>
+                </button>
+                <img
+                  src="./images/img-anim1.jpg"
+                  class="card-img-top mt-3"
+                  alt="Fresh Glow Setting Mist"
+                />
+                <div class="card-body pb-0">
+                  <h5 class="card-title">Fresh Glow Setting Mist</h5>
+                  <p class="card-text">
+                    A refreshing facial mist that helps set makeup while
+                    delivering lightweight hydration and a naturally luminous
+                    finish.
+                  </p>
+                  <h6 class="text-center">$31.00</h6>
+                  <div class="mb-3">
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                  </div>
+                </div>
+                <a href="#" class="btn btn-outline-dark btn-lg my-bag-btn"
+                  >ADD TO BAG</a
+                >
+              </div>
+            </div>
+
+            <!-- Product 18 -->
+            <div class="col-md-6 col-lg-3 my-3">
+              <div class="card my-card">
+                <button
+                  class="btn my-card-btn"
+                  data-bs-toggle="button"
+                  aria-pressed="false"
+                >
+                  <i class="fa-regular fa-heart my-icon"></i>
+                </button>
+                <img
+                  src="./images/sw9.jpeg"
+                  class="card-img-top mt-3"
+                  alt="Velvet Matte Lip Color"
+                />
+                <div class="card-body pb-0">
+                  <h5 class="card-title">Velvet Matte Lip Color</h5>
+                  <p class="card-text">
+                    A luxurious matte lip color offering rich pigmentation, a
+                    smooth texture, and comfortable wear for every occasion.
+                  </p>
+                  <h6 class="text-center">$30.00</h6>
+                  <div class="mb-3">
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                  </div>
+                </div>
+                <a href="#" class="btn btn-outline-dark btn-lg my-bag-btn"
+                  >ADD TO BAG</a
+                >
+              </div>
+            </div>
+
+            <!-- Product 19 -->
+            <div class="col-md-6 col-lg-3 my-3">
+              <div class="card my-card">
+                <button
+                  class="btn my-card-btn"
+                  data-bs-toggle="button"
+                  aria-pressed="false"
+                >
+                  <i class="fa-regular fa-heart my-icon"></i>
+                </button>
+                <img
+                  src="./images/sw10.jpeg"
+                  class="card-img-top mt-3"
+                  alt="Essential Beauty Brush"
+                />
+                <div class="card-body pb-0">
+                  <h5 class="card-title">Essential Beauty Brush</h5>
+                  <p class="card-text">
+                    A premium makeup brush with ultra-soft bristles designed for
+                    seamless blending and an effortlessly professional makeup
+                    finish.
+                  </p>
+                  <h6 class="text-center">$27.00</h6>
+                  <div class="mb-3">
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                  </div>
+                </div>
+                <a href="#" class="btn btn-outline-dark btn-lg my-bag-btn"
+                  >ADD TO BAG</a
+                >
+              </div>
+            </div>
+
+            <!-- Product 20 -->
+            <div class="col-md-6 col-lg-3 my-3">
+              <div class="card my-card">
+                <button
+                  class="btn my-card-btn"
+                  data-bs-toggle="button"
+                  aria-pressed="false"
+                >
+                  <i class="fa-regular fa-heart my-icon"></i>
+                </button>
+                <img
+                  src="./images/sw1.jpeg"
+                  class="card-img-top mt-3"
+                  alt="Signature Beauty Collection"
+                />
+                <div class="card-body pb-0">
+                  <h5 class="card-title">Signature Beauty Collection</h5>
+                  <p class="card-text">
+                    A curated collection of beauty essentials designed to
+                    elevate your daily routine and inspire endless makeup
+                    possibilities.
+                  </p>
+                  <h6 class="text-center">$89.00</h6>
+                  <div class="mb-3">
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                    <i class="fas fa-star text-dark"></i>
+                  </div>
+                </div>
+                <a href="#" class="btn btn-outline-dark btn-lg my-bag-btn"
+                  >ADD TO BAG</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <!-- <div id="footer"></div>
+  <script>
+      fetch('footer.html')
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById('footer').innerHTML = data;
+      });
+  </script> -->
+    <!-- End of Footer  -->
+
+    <script src="./scripts/bootstrap.bundle.js"></script>
+  </body>
+</html>
