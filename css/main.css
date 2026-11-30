@@ -45,7 +45,7 @@ ul{
 /******************** Header ********************/
 header{
     height: 100vh;
-    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.8)), url(../images/c0.jpg);
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.8)), url(../images/c0.png);
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -330,7 +330,7 @@ header{
 
 /******************** Black Friday Section ********************/
 .my-bf-img{
-  background: url('../images/blackfriday.jpg') no-repeat left center; 
+  background: url('../images/blackfriday.png') no-repeat left center; 
   background-size: cover;
   height: 500px; 
   position: relative; 
@@ -380,7 +380,7 @@ header{
 .mybg {
     background: linear-gradient(105deg, black 0%,  
                                 gray 50%,transparent 50%) , 
-                                url(../images/skin.jpg) ;
+                                url(../images/skin.png) ;
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
