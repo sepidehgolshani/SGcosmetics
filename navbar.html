@@ -1,66 +1,114 @@
 <!-- Navigation Section -->
-    
-    <!-- First Navbar (Normal, Scrollable) -->
-    <nav class="navbar1 navbar navbar-expand-md navbar-light shadow-sm bg-light py-3 py-md-0">
-        <div class="container-fluid">
-            <a href="./index.html" class="navbar-brand ms-3">   <!-- logo -->
-                <img src="./images/logon-b.png" style="width: 120px;" alt="Company Logo">
-            </a>
-            <ul class="navbar-nav list-unstyled me-2 ps-2 ms-md-auto flex flex-sm-column flex-md-row-reverse">
-                <li class="nav-item mx-3">
-                    <a href="./signin.html" class="nav-link my-icon custom-tooltip" data-bs-toggle="tooltip" 
-                     data-bs-placement="bottom" data-bs-html="true" title="Sign in" aria-label="Sign in">
-                        <i class="fa-regular fa-user"></i>
-                    </a>
-                </li>
-                <li class="nav-item mx-3">
-                    <a href="./shoppingCart.html" class="nav-link my-icon custom-tooltip" data-bs-toggle="tooltip" 
-                    data-bs-placement="bottom" data-bs-html="true" title="Shopping Cart" aria-label="Shopping Cart">
-                        <i class="fa-solid fa-bag-shopping"></i>
-                    </a> 
-                </li>
-                <li class="nav-item mx-3">
-                    <form action="" class="form-inline">
-                        <div class="input-group">
-                            <button class="btn my-search-button">
-                                <i class="fas fa-search"></i>
-                            </button>
-                            <input type="text" placeholder="Search" class="form-control my-search-input" name="nav-search" id="nav-search">
-                            <label for="nav-search" class="visually-hidden">Search</label>
-                        </div>
-                    </form>
-                </li>
-            </ul>
-        </div>
-    </nav>
-    
-    <!-- Navbar 2 -->
-    <nav class="navbar2 navbar navbar-expand-md shadow-sm nav-menu">  <!-- JS-> (+ custom-navbar) , CSS-> (navMenu) -->
-            <!-- triple bar button --> 
-        <button class="navbar-toggler nav-button my-2" data-bs-toggle="collapse" data-bs-target="#mynav" aria-controls="mynav" aria-expanded="false" aria-label="Toggle navigation">  <!-- JS-> (change) class -->                      
-            <!-- <span class="navbar-toggler-icon"></span> or for Personalization -->
-            <div class=" line1 bg-white"></div>
-            <div class=" line2 bg-white"></div>
-            <div class=" line3 bg-white"></div>
-        </button>
-        <div class="collapse navbar-collapse" id="mynav"> <!-- CSS-> (navbar-collapse) -->
-            <ul class="navbar-nav list-unstyled flex-column flex-md-row-reverse ms-auto">
-                <li class="nav-item">
-                    <a href="./index.html" class="nav-link menu-item ms-2 me-3" aria-current="page">Home</a> <!-- CSS-> (menu-item) -->
-                </li>
-                <li class="nav-item">
-                    <a href="./products.html" class="nav-link menu-item mx-2" target="_blank">Products</a>
-                </li>
-                <li class="nav-item">
-                    <a href="./gallery.html" class="nav-link menu-item mx-2">Gallery</a>
-                </li>
-                <li class="nav-item">
-                    <a href="./about.html" class="nav-link menu-item mx-2">About us</a>
-                </li>
-                <li class="nav-item">
-                    <a href="./contact.html" class="nav-link menu-item mx-2">Contact us</a>
-                </li>
-            </ul>
-        </div>
-    </nav>
-    <!-- End of Navbar -->
+
+<!-- First Navbar (Normal, Scrollable) -->
+<nav
+  class="navbar1 navbar navbar-expand-md navbar-light shadow-sm bg-light py-3 py-md-0"
+>
+  <div class="container-fluid">
+    <a href="./index.html" class="navbar-brand ms-3">
+      <!-- logo -->
+      <img src="./images/logon-b.jpg" style="width: 120px" alt="Company Logo" />
+    </a>
+    <ul
+      class="navbar-nav list-unstyled me-2 ps-2 ms-md-auto flex flex-sm-column flex-md-row-reverse"
+    >
+      <li class="nav-item mx-3">
+        <a
+          href="./signin.html"
+          class="nav-link my-icon custom-tooltip"
+          data-bs-toggle="tooltip"
+          data-bs-placement="bottom"
+          data-bs-html="true"
+          title="Sign in"
+          aria-label="Sign in"
+        >
+          <i class="fa-regular fa-user"></i>
+        </a>
+      </li>
+      <li class="nav-item mx-3">
+        <a
+          href="./shoppingCart.html"
+          class="nav-link my-icon custom-tooltip"
+          data-bs-toggle="tooltip"
+          data-bs-placement="bottom"
+          data-bs-html="true"
+          title="Shopping Cart"
+          aria-label="Shopping Cart"
+        >
+          <i class="fa-solid fa-bag-shopping"></i>
+        </a>
+      </li>
+      <li class="nav-item mx-3">
+        <form action="" class="form-inline">
+          <div class="input-group">
+            <button class="btn my-search-button">
+              <i class="fas fa-search"></i>
+            </button>
+            <input
+              type="text"
+              placeholder="Search"
+              class="form-control my-search-input"
+              name="nav-search"
+              id="nav-search"
+            />
+            <label for="nav-search" class="visually-hidden">Search</label>
+          </div>
+        </form>
+      </li>
+    </ul>
+  </div>
+</nav>
+
+<!-- Navbar 2 -->
+<nav class="navbar2 navbar navbar-expand-md shadow-sm nav-menu">
+  <!-- JS-> (+ custom-navbar) , CSS-> (navMenu) -->
+  <!-- triple bar button -->
+  <button
+    class="navbar-toggler nav-button my-2"
+    data-bs-toggle="collapse"
+    data-bs-target="#mynav"
+    aria-controls="mynav"
+    aria-expanded="false"
+    aria-label="Toggle navigation"
+  >
+    <!-- JS-> (change) class -->
+    <!-- <span class="navbar-toggler-icon"></span> or for Personalization -->
+    <div class="line1 bg-white"></div>
+    <div class="line2 bg-white"></div>
+    <div class="line3 bg-white"></div>
+  </button>
+  <div class="collapse navbar-collapse" id="mynav">
+    <!-- CSS-> (navbar-collapse) -->
+    <ul
+      class="navbar-nav list-unstyled flex-column flex-md-row-reverse ms-auto"
+    >
+      <li class="nav-item">
+        <a
+          href="./index.html"
+          class="nav-link menu-item ms-2 me-3"
+          aria-current="page"
+          >Home</a
+        >
+        <!-- CSS-> (menu-item) -->
+      </li>
+      <li class="nav-item">
+        <a
+          href="./products.html"
+          class="nav-link menu-item mx-2"
+          target="_blank"
+          >Products</a
+        >
+      </li>
+      <li class="nav-item">
+        <a href="./gallery.html" class="nav-link menu-item mx-2">Gallery</a>
+      </li>
+      <li class="nav-item">
+        <a href="./about.html" class="nav-link menu-item mx-2">About us</a>
+      </li>
+      <li class="nav-item">
+        <a href="./contact.html" class="nav-link menu-item mx-2">Contact us</a>
+      </li>
+    </ul>
+  </div>
+</nav>
+<!-- End of Navbar -->

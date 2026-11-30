@@ -45,7 +45,7 @@ ul{
 /******************** Header ********************/
 header{
     height: 100vh;
-    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.8)), url(../images/c1.jfif);
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.8)), url(../images/c0.jpg);
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -380,7 +380,7 @@ header{
 .mybg {
     background: linear-gradient(105deg, black 0%,  
                                 gray 50%,transparent 50%) , 
-                                url(../images/skin.jpeg) ;
+                                url(../images/skin.jpg) ;
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
